@@ -1,2 +1,18 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 300px;
+  margin: 20px;
+}
 
-/* Your CSS Code here. */
+div {
+  display: flex;
+  flex-direction: column;
+}
+
+div:has(#checkbox) {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
